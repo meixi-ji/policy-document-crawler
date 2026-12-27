@@ -1,0 +1,3 @@
+province,province_id,city,city_id,county,county_id,title,document_no,document_type,date,url,content,attachments
+辽宁省,210000,丹东市,210600,凤城市,210682,示例政策文件一,凤政发〔2026〕1号,政府文件,2026-01-03,https://www.example.invalid/notice-001,这是一条用于展示字段结构的合成样例数据，不是实际抓取结果。,demo_notice.pdf
+辽宁省,210000,丹东市,210600,凤城市,210682,示例政策文件二,凤政办发〔2026〕2号,政府文件,2026-01-06,https://www.example.invalid/notice-002,第二条合成样例数据用于说明正文与附件字段的展示方式。,
